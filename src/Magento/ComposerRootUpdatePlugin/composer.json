@@ -2,7 +2,7 @@
   "name": "mage-os/composer-root-update-plugin",
   "type": "composer-plugin",
   "description": "Plugin to look ahead for Mage-OS project root changes when running composer require-commerce for new mage-os/product metapackage versions",
-  "version": "2.0.6",
+  "version": "3.6.0",
   "license": [
     "OSL-3.0",
     "AFL-3.0"
